@@ -1,11 +1,8 @@
+This fork adds SystemC, UVM-SystemC, UVM-1.2 and UVM-2020-3.2
+
 # OSS CAD Suite
 
 [![linux-x64](https://github.com/YosysHQ/oss-cad-suite-build/actions/workflows/linux-x64.yml/badge.svg)](https://github.com/YosysHQ/oss-cad-suite-build/releases/latest)
-[![darwin-x64](https://github.com/YosysHQ/oss-cad-suite-build/actions/workflows/darwin-x64.yml/badge.svg)](https://github.com/YosysHQ/oss-cad-suite-build/releases/latest)
-[![windows-x64](https://github.com/YosysHQ/oss-cad-suite-build/actions/workflows/windows-x64.yml/badge.svg)](https://github.com/YosysHQ/oss-cad-suite-build/releases/latest)
-
-[![linux-arm64](https://github.com/YosysHQ/oss-cad-suite-build/actions/workflows/linux-arm64.yml/badge.svg)](https://github.com/YosysHQ/oss-cad-suite-build/releases/latest)
-[![darwin-arm64](https://github.com/YosysHQ/oss-cad-suite-build/actions/workflows/darwin-arm64.yml/badge.svg)](https://github.com/YosysHQ/oss-cad-suite-build/releases/latest)
 
 ## Important
 >[!WARNING]
@@ -114,18 +111,6 @@ fish_add_path "<extracted_location>/oss-cad-suite/bin"
 source <extracted_location>/oss-cad-suite/environment.fish
 ```
 
-Windows
-```batch
-from existing CMD prompt:
-<extracted_location>\oss-cad-suite\environment.bat
-
-from existing PowerShell prompt:
-. <extracted_location>\oss-cad-suite\environment.ps1
-
-to create new CMD prompt:
-<extracted_location>\oss-cad-suite\start.bat
-```
-
 **NOTE:** when environment is set, `python3` from package becomes available as well, this enables usage of *Migen* and *Amaranth* HDL and *LiteX* libraries scripts as usual. When OSS CAD Suite is just added in PATH to use packaged python3 use `tabbypy3` to start python environment. For Windows, there are no wrappers and using environment.bat is only choice.
 
 ## Using LiteX
@@ -146,18 +131,6 @@ python3 litex_setup.py install
 Any personal Linux based computer should just work; no additional packages need to be installed on the system to make OSS CAD Suite work.
 Distributed libraries are based on Ubuntu 26.04, but everything is packaged in such a way so it can be used on any Linux distribution.
 
-### darwin-x64
-Any macOS 13.00 or later with Intel CPU should use this distribution package.
-
-### darwin-arm64
-Any macOS 13.00 or later with M1/M2/M4 CPU should use this distribution package.
-
-### windows-x64
-This architecture is supported for Windows 10 and 11. 
-
-### linux-arm64
-ARM64 based Linux devices using 64bit CPU as in Raspberry Pi 4,5 and 400 (with 64bit version of OS installed), and also laptops like the MNT Reform 2 can use this distribution package.
-
 ## Contributing
 
 To be able to build OSS CAD Suite yourself, you need to install `docker` (please note this only works on x64 platforms or under rosetta on macos-arm) and `python 3.6` or higher, with the `click` library.
@@ -167,17 +140,17 @@ After that just running ```./builder.py``` should work fine.
 
 To build default build:
 ```bash
-./builder.py build 
+./builder.py build --arch=linux-x64
 ```
 
 To skip update of source code, you can always:
 ```bash
-./builder.py build --no-update
+./builder.py build --arch=linux-x64 --no-update
 ```
 
 To build specific target and architecture:
 ```bash
-./builder.py build --target=yosys --arch=linux-arm64
+./builder.py build --target=yosys --arch=linux-x64
 ```
 
 ## Alternatives
