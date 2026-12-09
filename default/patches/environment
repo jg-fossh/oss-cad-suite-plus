@@ -87,3 +87,13 @@ export GHDL_PREFIX="$release_topdir_abs/lib/ghdl"
 if [ -n "${BASH-}" ] || [ -n "${ZSH_VERSION-}" ] ; then
     hash -r 2>/dev/null
 fi
+
+export SYSTEMC_HOME="$YY_ROOT"
+export FC4SC_HOME="$YY_ROOT/include/fc4sc"
+export UVM_SYSTEMC_HOME="$YY_ROOT"
+export CRAVE_HOME="$YY_ROOT"
+
+export UVM_1_2_HOME="$YY_ROOT/share/uvm-1.2/src"
+export UVM_2020_3_2_HOME="$YY_ROOT/share/uvm-2020-3.2/src"
+export UVM_HOME="$UVM_2020_3_2_HOME"
+

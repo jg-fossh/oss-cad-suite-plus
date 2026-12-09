@@ -164,7 +164,7 @@ Target(
 Target(
 	name = 'prjtrellis-bba',
 	sources = [ 'prjtrellis', 'nextpnr' ],
-	gitrev = [ ('nextpnr', 'ecp5'), ('nextpnr', 'machxo2') ],
+	gitrev = [ ('nextpnr', 'ecp5') ],
 	build_native = True,
 )
 

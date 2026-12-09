@@ -2,7 +2,7 @@ from src.base import Target
 
 Target(
     name = 'default',
-    release_name = 'oss-cad-suite',
+    release_name = 'oss-cad-suite-plus',
     top_package = True,
     dependencies = [
         'yosys',
@@ -14,7 +14,7 @@ Target(
         'nextpnr-generic',
         'nextpnr-ice40',
         'nextpnr-ecp5',
-        'nextpnr-machxo2',
+        # 'nextpnr-machxo2',
         'nextpnr-nexus',
         'nextpnr-himbaechel',
         'icestorm',
@@ -42,6 +42,11 @@ Target(
         'cocotb',
         'surfer',
         'ric3',
+        'systemc',
+        'fc4sc',
+        'uvm-systemc',
+        'crave',
+        'uvm',
     ],
     branding = 'OSS CAD Suite',
     readme = 'README',

@@ -66,3 +66,14 @@ end
 
 set --export VERILATOR_ROOT "$release_topdir_abs/share/verilator"
 set --export GHDL_PREFIX "$release_topdir_abs/lib/ghdl"
+
+set -gx SYSTEMC_HOME "$YY_ROOT"
+set -gx UVM_SYSTEMC_HOME "$YY_ROOT"
+set -gx CRAVE_HOME "$YY_ROOT"
+set -gx FC4SC_HOME "$YY_ROOT/include/fc4sc"
+
+set -gx UVM_1_2_HOME "$YY_ROOT/share/uvm-1.2/src"
+set -gx UVM_2020_3_2_HOME "$YY_ROOT/share/uvm-2020-3.2/src"
+set -gx UVM_HOME "$UVM_2020_3_2_HOME"
+
+

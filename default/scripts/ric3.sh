@@ -1,5 +1,8 @@
 cd ric3
+rm -rf deps/* .git/modules/deps/*
+git submodule update --init --recursive --force
 export RUSTUP_TOOLCHAIN=nightly-2026-01-01
+
 sed -i 's/\.env("CXX", "clang++")/\/\/.env("CXX", "clang++")/g' deps/cadical-rs/build.rs
 sed -i 's/Config::new(bindings)\.build();/Config::new(bindings).define("CMAKE_TRY_COMPILE_TARGET_TYPE", "STATIC_LIBRARY").build();/g' deps/cadical-rs/build.rs
 sed -i 's/\.env("CC", "clang")/\/\/.env("CC", "clang")/g' deps/kissat-rs/build.rs 
